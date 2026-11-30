@@ -21,4 +21,4 @@ I build with coding agents daily, under guardrails: documented agent rules, stri
 #### Contact
 [LinkedIn](https://www.linkedin.com/in/aktan-rysaliev-4bb770201/) · whytdan@gmail.com
 
-Most of my work lives in private repositories. Happy to walk through it on a call.
+Most of my work lives in private repositories.
